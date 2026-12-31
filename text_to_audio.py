@@ -29,7 +29,7 @@ def text_to_speech_file(text: str, folder: str) -> str:
     )
 
     # uncomment the line below to play the audio back
-    # play(response)
+    #play(response)
 
     # Generating a unique file name for the output MP3 file
     save_file_path = os.path.join(f"user_uploads/{folder}", "audio.mp3")
@@ -46,4 +46,3 @@ def text_to_speech_file(text: str, folder: str) -> str:
     return save_file_path
 
 
-#text_to_speech_file("Hey I am a good boy and its the python course", "e2c78136-036d-11f2-b06e-cc4740ebf854")
